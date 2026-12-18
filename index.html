@@ -19,7 +19,20 @@
             padding: 0;
             margin: 0;
         }
-        </style>
+      #titre-carte {
+  position: absolute; top: 10px; left: 50%; transform: translateX(-50%);
+  z-index: 1000; background: rgba(255,255,255,0.92);
+  padding: 8px 16px; border-radius: 6px; max-width: 50%;
+  font: bold 18px sans-serif; text-align: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+#nord {
+  position: absolute; bottom: 45px; left: 12px; z-index: 1000;
+  background: rgba(255,255,255,0.92); padding: 4px 9px; border-radius: 6px;
+  font: bold 14px sans-serif; text-align: center; line-height: 1.1;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+  </style>
         <title>Haute vallée de l'Arve : moins d'habitants, plus de jours de pollution</title>
     <style>
 .leaflet-control-layers-list::before {
@@ -32,6 +45,8 @@
 </style>
 </head>
     <body>
+<div id="titre-carte">Haute vallée de l'Arve : moins d'habitants, plus de jours de pollution</div>
+<div id="nord">▲<br>N</div>
         <div id="map">
         </div>
         <script src="js/qgis2web_expressions.js"></script>
@@ -1599,6 +1614,9 @@
             setTimeout(function() {
                 toggleLayerControl.click();
             }, 10);
+setTimeout(function() {
+    toggleLayerControl.click();
+}, 100);
             // Collapsed touch/small screen
             var isSmallScreen = window.innerWidth < 650;
             if (isSmallScreen) {
@@ -1634,5 +1652,9 @@
         });
         </script>        
         <script src="./custom_code/custom.js"></script>
-    </body>
+   <script>
+L.control.scale({imperial: false, position: 'bottomleft'}).addTo(map);
+map.fitBounds([[45.82, 6.15], [46.25, 6.98]]);
+</script>
+ </body>
 </html>
