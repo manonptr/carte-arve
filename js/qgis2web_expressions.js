@@ -757,7 +757,7 @@ function fnc_project_color(values, context) {
 
 
 
-function exp_label_JoursdepollutionauxPM10nov2025nov2026_7_eval_expression(context) {
+function exp_label_JoursdepollutionauxPM10nov2025nov2026_5_eval_expression(context) {
     // nom_station || '\n' || jours_count || ' jours'
 
     var feature = context.feature;
@@ -770,7 +770,7 @@ function exp_label_JoursdepollutionauxPM10nov2025nov2026_7_eval_expression(conte
 }
 
 
-function exp_label_JoursdepollutionauxPM10nov2025nov2026_7_eval_expression(context) {
+function exp_label_JoursdepollutionauxPM10nov2025nov2026_5_eval_expression(context) {
     // nom_station || '\n' || jours_count || ' jours'
 
     var feature = context.feature;
